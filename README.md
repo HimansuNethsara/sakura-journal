@@ -50,13 +50,15 @@
 
 ## 📸 System Showcase
 
-| Sign In | Sign Up |
-| :---: | :---: |
-| <img src="assets/signin.png" alt="Sign In" width="250"> | <img src="assets/signup.png" alt="Sign Up" width="250"> |
+*(Click on any image to view it in full size)*
 
-| Active Tasks | Notes Management |
-| :---: | :---: |
-| <img src="assets/task-active-screen.png" alt="Tasks" width="250"> | <img src="assets/notes-screen.png" alt="Notes" width="250"> |
+| Sign In | Sign Up | Active Tasks |
+| :---: | :---: | :---: |
+| <img src="assets/signin.png" alt="Sign In" width="240"> | <img src="assets/signup.png" alt="Sign Up" width="240"> | <img src="assets/task-active-screen.png" alt="Tasks" width="240"> |
+
+| Notes Management | Deleted Tasks | Settings |
+| :---: | :---: | :---: |
+| <img src="assets/notes-screen.png" alt="Notes" width="240"> | <img src="assets/deleted-tasks-screen.png" alt="Deleted" width="240"> | <img src="assets/settings-screen.png" alt="Settings" width="240"> |
 
 ## 🏗️ System Architecture
 
