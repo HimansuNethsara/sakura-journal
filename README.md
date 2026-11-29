@@ -60,14 +60,16 @@
 | :---: | :---: | :---: |
 | <img src="assets/notes-screen.png" alt="Notes" width="240"> | <img src="assets/deleted-tasks-screen.png" alt="Deleted" width="240"> | <img src="assets/settings-screen.png" alt="Settings" width="240"> |
 
-## 🏗️ System Architecture
+## 🏗️ System Architecture & Data Flow
 
-The application follows a **client-server, component-based architecture**:
+The application follows a **client-server, component-based architecture** with a hybrid data storage strategy:
 
 1. **Entry Point (`App.tsx`):** Restores user sessions from `AsyncStorage` and wraps the app in an `AuthContext`.
 2. **Routing:** Unauthenticated users are routed to the Sign-In/Sign-Up stack, while authenticated users see the main Bottom Tab navigation.
-3. **Data Persistence:** Tasks and Notes are stored locally as JSON strings in `AsyncStorage`.
-4. **Backend Communication:** Sign-in and registration make `POST` requests to a remote HTTP backend to verify credentials and fetch profile images.
+3. **Authentication Flow (Online):** Sign-in and registration make `POST` requests to a remote Java HTTP backend to verify credentials and fetch profile images. *Note: This requires an active internet connection.*
+4. **Data Persistence (Offline-First):** Tasks and Notes are stored locally as JSON strings in `AsyncStorage`. 
+   - **Offline Capability:** Because tasks and notes are stored locally, users can create, edit, and manage their productivity data without an internet connection.
+   - **Limitation:** Local storage is device-specific. Changes to tasks and notes do not sync to the backend or across multiple devices. If the app is uninstalled, local data is lost.
 
 ## 🗄️ Data Models
 
