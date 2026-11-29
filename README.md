@@ -48,6 +48,16 @@
 | **UI/UX** | React Native Gesture Handler, Expo Image Picker, Custom Alerts |
 | **Backend** | External Java/REST API (via Ngrok during development) |
 
+## 📸 System Showcase
+
+| Sign In | Sign Up |
+| :---: | :---: |
+| <img src="assets/signin.png" alt="Sign In" width="250"> | <img src="assets/signup.png" alt="Sign Up" width="250"> |
+
+| Active Tasks | Notes Management |
+| :---: | :---: |
+| <img src="assets/task-active-screen.png" alt="Tasks" width="250"> | <img src="assets/notes-screen.png" alt="Notes" width="250"> |
+
 ## 🏗️ System Architecture
 
 The application follows a **client-server, component-based architecture**:
