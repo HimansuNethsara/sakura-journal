@@ -34,9 +34,10 @@ To ensure fast performance and offline capabilities, the app uses a hybrid data 
 
 ### 📝 Task Management (To-Do)
 - Create, edit, complete, and delete tasks.
-- Due-date and time tracking with automated overdue detection (runs while the app is active).
+- Due-date and time tracking with automated overdue detection (runs every 30 seconds while the app is active).
 - Swipe actions and animated forms.
 - Active, Completed, and Archived task views.
+- Immediate permanent deletion upon user confirmation.
 
 ### 📚 Note Management
 - Create and edit rich text notes.
@@ -91,7 +92,8 @@ The application follows a **client-server, component-based architecture** with a
 - **title**: string
 - **description**: string
 - **dueDate**: string
-- **status**: "pending" | "completed" | "archived" | "deleted" *(Note: Tasks use "deleted", while Notes use "bin" for trash).*
+- **status**: "pending" | "completed" | "archived" 
+*(Note: Deleting a task permanently removes it from the array; there is no "deleted" or "bin" status for tasks).*
 
 ### Note Entity (Stored in AsyncStorage)
 - **id**: string
@@ -125,8 +127,9 @@ For local development, configure the API URL in `config.ts` to point to the back
 *(Note: As an early foundational project, the following production-level improvements were identified for future iterations).*
 - [ ] **Security:** Implement secure session management using JWT or another server-validated authentication mechanism. The current implementation stores user identity locally and does not validate a server-issued token on subsequent authenticated requests.
 - [ ] **Security:** Encrypt local `AsyncStorage` data for sensitive user info.
-- [ ] **Infrastructure:** Replace the hard-coded Ngrok URL with dynamic environment variables.
+- [ ] **Infrastructure:** Replace the hard-coded Ngrok URL in `config.ts` with dynamic environment variables.
 - [ ] **Features:** Add Cloud Sync so tasks and notes synchronize across multiple devices.
+- [ ] **UX:** Add a "Trash/Bin" soft-delete flow for Tasks (similar to Notes) instead of immediate permanent deletion.
 - [ ] **UX:** Add offline-state handling and confirmation dialogs for permanent deletion.
 
 ## 👨‍💻 Author
